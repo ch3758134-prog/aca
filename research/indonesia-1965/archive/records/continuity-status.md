@@ -1992,3 +1992,18 @@ GOAL保持ACTIVE / OPEN-ENDED；本状态所载SHA是写入状态之前最后一
 **追加核验｜同期公开口径（S115）**：重新读到Cornell编辑版收录的四组PKI相关文本：East Java Pemuda Rakjat（署10月1日、据《Berita Yudha》10月7日刊本）公开支持运动；North Sumatra委员会10月4日要求勿仓促判断、以苏加诺信息为准；Jogjakarta委员会10月5日称军内问题且党无份，并报告本地党/群众组织办公楼被破坏；中央Politbiro文本署10月5日，公开称中央委员会不介入，列入革命委员会的党员事前没被告知或征求同意，译文依据《Ariwarti Waspada》10月8、9日；Central Java委员会10月7/8日再要求基层执行政治局声明和维持秩序。各文本的组织层级、日期和政治含义不同，且皆为报刊再刊或编译译文，不等于秘密指挥链。
 
 特别是Sudisman在1967年把政治局声明说成10月6日并概括为“党不知道”，而S115所载中央文本署10月5日、写的是“不介入”，没有直接否认Aidit本人事前知情。这里同时有日期/文本身份差异和命题范围差异，不能径自断为某方误记；公开声明的组织口径也不能代替对私人认知的核查。[S115;S260;S253;Q605]
+
+
+## 2026-11-29 UTC｜ONGOING｜Aidit致苏加诺两条信件来源链复核
+
+本轮新增登记S1600–S1603、检索批次Q606和关键覆盖项CV666；chronology与中央领导/特别局审计备忘同步补入。**不能将本条视为研究完成。**
+
+发现的关键分歧：Hunter叙述中，10月2日Solo信先被说成由Sujoto于10月3日退回，后又称该信可能经Lukman于10月6日送达；CIA/SRS沿用10月2日成信、10月6日可能到达的说法。Fic则在其2007印尼版附录刊出一份标为1965年10月6日、据称写于Blitar的Aidit信，叙述10月1—5日并称Njoto在Bogor交信；附录把材料归于中校Djiwo Sugondo、TEPERPU于1971年4月29日提供。其文本不是原件影像，原件/抄件身份、机构及移交链不明。Tempo追随Fic，不构成独立印证；Asvi Warman Adam提出真伪疑问，但不能据此定伪。信中文字与Mahmilub中Sudjono证言关于Aidit如何离开住宅的叙述也存在直接分歧，待查原卷。
+
+**精确下一步：**
+1. 查Hunter所引Soegiarso Soerojo《Siapa Menabur Angin Akan Menuai Badai》pp.232–233与Antone Dake《The Sukarno File》pp.56–59，建立这条10月2日信叙述的源头与相互依赖图。
+2. 查“TEPERPU”机构全称、1971年人事/文书编制和Djiwo Sugondo身份，寻找原件、复写件、收发登记及Fic收件函。
+3. 查Sujoto、Njoto、Sudjono的原始Mahmilub笔录和10月6日Bogor内阁会议收文/议程，判断是否有一封或两封信以及分别由谁递送。
+4. 将两版文本逐段与CIA五点摘要、Fic附录和会议记录比对，记录不同措辞和新增信息，不以相似内容等同文本相同。
+
+当前正式claim-ledger.csv仍不可读，不新造C编号。仓库唯一研究分支不变，GOAL继续ACTIVE / OPEN-ENDED。
