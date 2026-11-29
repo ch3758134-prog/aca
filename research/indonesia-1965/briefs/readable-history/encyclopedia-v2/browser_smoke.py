@@ -73,6 +73,16 @@ def main():
             check("G30S topic mobile has no horizontal overflow", page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2"))
             page.set_viewport_size({"width": 1440, "height": 900})
 
+            page.goto(FULL.as_uri()+"#g30s/aftermath", wait_until="load")
+            check("Blitar civilian food and family history visible", page.locator("#pr-034-blitar-food").count() == 1 and page.locator("#pr-034-blitar-foster").count() == 1)
+            check("Blitar civilian political and religious history visible", page.locator("#pr-034-blitar-civil").count() == 1 and "C3066" in page.locator("#pr-034-blitar-civil").inner_text())
+            page.goto(FULL.as_uri()+"#people/person-zainab-blitar-witness", wait_until="load")
+            check("pseudonymous civilian profile preserves uncertainty", "化名" in page.locator("#main").inner_text())
+            page.goto(FULL.as_uri()+"#organizations/blitar-embah-wali-community", wait_until="load")
+            check("distinct civic community has three sourced roles", all(n in page.locator("#main").inner_text() for n in ["Setiaji","Kasman","Prawiro"]))
+            page.goto(FULL.as_uri()+"#events/event-blitar-1971-religious-detention", wait_until="load")
+            check("1971 Blitar civic detention opens as separate event", "1971" in page.locator("#main h2").inner_text())
+
             page.locator("nav.menu button[data-view='people']").click()
             check("people section opens", page.locator("#main").inner_text().count("人物") > 0)
             page.locator("#q").fill("塞马温")
