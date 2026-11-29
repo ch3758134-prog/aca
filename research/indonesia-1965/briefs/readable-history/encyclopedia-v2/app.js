@@ -37,7 +37,7 @@ function processItem(x,idx){
   var orgs=(x.orgs||[]).map(function(id){var o=omap.get(id);return o?button(o.name,"organizations",id):tag(id,"warn")}).join("　");
   var refs=(x.claims||[]).map(function(id){return '<button class="linkbtn" data-go="chrono" data-id="'+E(id)+'">'+E(id)+'</button>'}).join(" &nbsp; ");
   var ext=(x.evidence_urls||[]).filter(function(z){return z&&safe(z.url)}).map(function(z){return '<a href="'+E(z.url)+'" target="_blank" rel="noopener noreferrer">'+E(z.label||"已定位的外部史料")+'</a>'}).join('；');
-  return '<article class="panel process" id="'+E(x.id)+'"><div class="kicker">历史过程 '+String(idx+1).padStart(2,"0")+'　'+E(x.period)+'</div><h3 class="process-title">'+E(x.title)+'</h3><div class="reader">'+String(x.body||"").split(/\n+/).filter(Boolean).map(function(p){return "<p>"+E(p)+"</p>"}).join("")+'</div>'+
+  return '<article class="panel process" id="'+E(x.id)+'"><div class="kicker">历史过程 '+String(idx+1).padStart(2,"0")+'　'+E(x.period)+'</div><h3 class="process-title">'+E(x.title)+'</h3><div class="reader">'+String(x.body||"").split(/\n+/).filter(Boolean).map(function(p){if(p.indexOf("研究缺口｜")===0){var v=p.slice("研究缺口｜".length),i=v.indexOf("：");return '<aside class="research-gap" aria-label="尚未解决的历史认识"><b class="gap-label">研究缺口 · '+E(i>=0?v.slice(0,i):"待核历史关系")+'</b><p>'+E(i>=0?v.slice(i+1):v)+'</p></aside>'}return "<p>"+E(p)+"</p>"}).join("")+'</div>'+
   '<div class="process-related"><div><b>涉及的历史组织：</b> '+(orgs||'<span class="micro">本段不预设某组织为唯一主体</span>')+'</div>'+
   '<div><b>可继续调查的人物：</b> '+(persons||'<span class="micro">具体参与人尚未逐名整理</span>')+'</div>'+
   '<div><b>研究事实：</b> '+(refs||tag("该段尚未挂接单项事实编号","warn"))+'</div>'+(ext?'<div><b>可核查史料：</b>'+ext+'</div>':'')+'</div>'+
@@ -48,7 +48,7 @@ function renderProcesses(){
   var toc='<details class="panel process-toc" open><summary>浏览具体历史过程（'+items.length+'项）</summary><div class="process-items">'+items.map(function(x,i){return '<button class="process-tab '+(selected&&x.id===selected.id?"selected":"")+'" data-go="read" data-id="'+E(x.id)+'"><span>'+String(i+1).padStart(2,"0")+'</span><span>'+E(x.title)+'</span></button>'}).join("")+'</div></details>';
   var header=title("印度尼西亚共产主义运动及其社会世界","沿具体组织活动、社会生产、人员联系和制度变化阅读。日期是事件发生时的证据坐标，不预设某一次政治危机是此前历史必然要抵达的终点。")+stats();
   var buttons='<div class="process-actions"><button class="btn '+(!selected?"active":"")+'" data-go="read">顺读全部过程</button>　'+button("查某一时期发生的事实","chrono",selected?(selected.period.match(/1[6789]\d{2}|20\d{2}/)||[])[0]||"":"")+'　'+button("对照原有14章","legacy","")+'</div>';
-  var caution='<div class="notice">这是以已有史料为基础的重新串联，不宣称所有成员、会议和地方事实已经穷尽。具体任职、报告来源和地区执行有不确定处，均保留证据边界。新增过程是研究目录，不是把社会历史切成预先注定的“阶段”。</div>';
+  var caution='<div class="notice">正文保留已查明的事实、可检验解释和尚未闭合的历史关系。标注“研究缺口”的段落说明此处缺失的事实、当前判断边界和实际检索方向；它不是结论，也不是结束调查。可继续阅读后续已经独立查明的事实，但不应将跨过缺口视为因果关系成立。　<a href="../../../archive/records/g30s-integrated-research.md">统一研究底稿（含来源及核查状态）</a></div>';
   if(selected){
     var i=items.indexOf(selected);
     return header+buttons+caution+'<div class="process-layout">'+toc+'<div class="process-body">'+processItem(selected,i)+'<div class="pager"><button class="btn" data-go="read" data-id="'+E(items[Math.max(i-1,0)].id)+'" '+(i===0?"disabled":"")+'>上一过程</button><span class="micro">'+(i+1)+" / "+items.length+'</span><button class="btn" data-go="read" data-id="'+E(items[Math.min(i+1,items.length-1)].id)+'" '+(i===items.length-1?"disabled":"")+'>下一过程</button></div></div></div>';
@@ -58,8 +58,10 @@ function renderProcesses(){
 
 function render930(){
  var groups=[
- ["background","政治危机的社会与制度背景","军政权力、土地关系、政党内部争论及群众组织的独立活动。",["pr-024b","pr-025","pr-026","pr-026-cc-congress","pr-027","pr-027-land-courts","pr-027f","pr-027d","pr-028","pr-028-party-conference-1964","pr-028-sukarnoist","pr-029"]],
- ["authority","九三〇事件与国家权力变化","秘密联系、正式组织授权、政治声明与国家职权的变化。",["pr-030","pr-031","pr-031-authority"]],
+ ["pki-origins","印共的形成、分裂与重建","以组织自身为主线：领导机关、社会基础、早期革命经验与组织接续；保留1927—45及1948—51的断点。",["pr-004","pr-006","pr-011","pr-015","pr-017","pr-018","pr-019","pr-020","pr-020a","pr-021","pr-022","pr-022-pki-constitution","pr-022b"]],
+ ["pki-practice","印共的组织发展与政治实践","1954年纲领和党章确立后，组织、选举、企业和国家参与、经济政策、土地改革、地方差异如何变化。",["pr-024b","pr-024-plantation-bargaining","pr-025","pr-026","pr-026-cc-congress","pr-026-pki-state","pr-027","pr-027-pki-economic-theory","pr-027-land-courts","pr-027-pki-legislation","pr-027c","pr-027f","pr-028","pr-028-party-conference-1964","pr-028-pki-regions"]],
+ ["background","1965年以前的政治处境与军政关系","党内常规工作、国防政策、长期军事政治联系与危机前正式决策；明确呈现未取得的1965年中央报告。",["pr-027d","pr-028-sukarnoist","pr-029","pr-029-pki-military-history","pr-029-pki-1965-plenum"]],
+ ["authority","九三〇事件与印共的政治失败","政治局讨论、个人参与、全党授权与公开政治主张，继而考察总统权威、全国清算与国家制度变更。",["pr-030","pr-031","pr-031-authority"]],
  ["foreign","外部国家与国际关系","政策选择、外交记录、实际介入及其证据限度。",["pr-032-foreign-policy"]],
  ["regions","地区社会与政治镇压","企业、地方机关、政治组织、农户与迁离家庭的不同经历。",["pr-032","pr-032a","pr-033a","pr-033b","pr-033e","pr-033f"]],
  ["underground","地下组织、路线与海外联系","幸存干部的组织分化、政治总结及文本传播。",["pr-033","pr-033c","pr-033-exile-delegation","pr-033d","pr-034"]],
@@ -67,9 +69,9 @@ function render930(){
  ];
  var all=db.processes||[], selected=groups.find(function(g){return g[0]===state.id;});
  var tabs='<div class="chapter-nav"><button class="btn '+(!selected?"active":"")+'" data-go="g30s">全部专题</button>'+groups.map(function(g){return '<button class="btn '+(g===selected?"active":"")+'" data-go="g30s" data-id="'+E(g[0])+'">'+E(g[1])+'</button>'}).join("")+'</div>';
- var overview='<div class="panel"><h3>怎样理解九三〇及其历史转折</h3><div class="reader"><p>九三〇并不是独立于印度尼西亚社会的突发事件。理解它需要同时考察指导民主下的国家机关、陆军和群众组织各自的地位，土地与劳资关系，以及不同政治力量面对现实矛盾时的选择。不能把后来被镇压者一律视作事件参加者，也不能由后来的政治结局倒推所有此前的动机。</p><p>本专题依照上述问题组织现有正文，区分政治宣言、实际决定、国家法律、外交文书与个人经历。阅读时可直接展开相关历史叙述，再沿人物、组织和正式C/S编号追溯证据。政治事件并不等于完整社会历史。</p></div></div>';
+ var overview='<div class="panel"><h3>以印尼共产党为主体理解九三〇事件</h3><div class="reader"><p>从印共自身的组织形成、人员和资源、政治路线、实际工作出发，考察它怎样与国家、军队、其他政党及社会组织发生关系，怎样认识1965年的危机，以及事件以后组织如何遭到破坏和重新组合。不能把后来被镇压者一律视作运动参加者，也不能把1951年以来全部政治实践写成通向1965年的必然过程。</p><p>本专题与连续历史阅读使用同一批正文，不另写相互矛盾的专题摘要。已查明的事实直接写入相应历史过程；尚不清楚的关系在断点处标明，解释到哪里就停在哪里，不以概括性判断替代证据。尤其是1965年五月全会到九三〇运动的实际决策转变，目前仍有实质空白。研究不会因页面可读而停止。</p><p class="micro">来源链接附于各段。新增内容如未正式登记C/S编号，直接注明可复查文献及核验边界，不编造编号。<a href="../../../archive/records/g30s-integrated-research.md">查看统一研究底稿与继续追查路径</a>。</p></div></div>';
  var entities='<div class="panel"><h3>核心人物与组织档案</h3><p>'+["person-sukarno","person-aidit","person-suharto","person-sjam","person-sudisman","person-rewang","person-ruslan-widjajasastra","person-ismail-bakri"].map(function(id){var p=db.people.find(function(x){return x.id===id});return p?button(p.title,"people",id):""}).join("　")+'</p><p>'+["pki","pki-central-committee-1954","pki-central-committee-1959","pki-secretariat-1954","pkipolitburo","special","g30s","tni","pki-emergency-cc-1967","ccpkiabroad","pki-sudisman-jakarta-1966","pki-bakri-bandung-1966"].map(function(id){var o=omap.get(id);return o?button(o.name,"organizations",id):""}).join("　")+'</p><p>'+["event-pki-fifth-congress-1954","event-pki-sixth-congress-1959","event-pki-seventh-congress-1962","event-pki-national-conference-1964","event-foreign-channels","event-foreign-1965","event-supersemar","event-pki-bpkk-1968","event-blitar-1971-religious-detention","event-pertanu-petani-1966-land-defense","event-1968-westkal-refugee-committee"].map(function(id){var ev=db.events.find(function(x){return x.id===id});return ev?button(ev.title||ev.name||id,"events",id):""}).join("　")+'</p><p>'+button("1965年事实","chrono","1965")+'　'+button("1966年事实","chrono","1966")+'　'+button("1967年事实","chrono","1967")+'</p></div>';
- return title("九三〇事件及其历史转折","政治社会条件、组织决策、国家权力、地方社会与地下运动。")+tabs+(!selected?overview:"")+entities+
+ return title("印度尼西亚共产党与九三〇事件","组织史、政治实践、危机决策及失败后的组织与社会变迁。尚未解决的历史关系直接标明。")+tabs+(!selected?overview:"")+entities+
  (selected?[selected]:groups).map(function(g){return '<section class="topic-section"><div class="head"><h2>'+E(g[1])+'</h2><p>'+E(g[2])+'</p></div>'+g[3].map(function(id){var x=all.find(function(p){return p.id===id});return x?processItem(x,all.indexOf(x)):'<div class="notice">历史过程待同步：'+E(id)+'</div>'}).join("")+'</section>';}).join("")+tabs;
 }
 
