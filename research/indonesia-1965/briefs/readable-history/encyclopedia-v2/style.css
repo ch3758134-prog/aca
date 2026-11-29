@@ -21,3 +21,10 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .process-body.full .panel{margin-bottom:19px}.process-body.full .reader{max-width:800px}
 @media(max-width:900px){.process-layout{grid-template-columns:1fr}.process-toc{position:static;max-height:none}.process-items{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.process-items{grid-template-columns:1fr}.process-title{font-size:18px!important}.process-related .linkbtn{line-height:2}.process-actions{gap:9px}}
+
+/* Research gaps belong at the unresolved transition, not in a detached footnote. */
+.reader .research-gap{margin:18px 0 23px;padding:13px 16px;border-left:3px solid #b69153;background:#fffaf2;color:#5f523d;font-family:inherit;font-size:.88em;line-height:1.85;break-inside:avoid}
+.reader .research-gap .gap-label{display:block;font:700 13px/1.6 system-ui,sans-serif;color:#735729;margin-bottom:7px}
+.reader .research-gap p{margin:0}
+.notice a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+@media print{.reader .research-gap{border:1px solid #b69153;border-left:3px solid #b69153;background:#fff!important;color:#333}}
