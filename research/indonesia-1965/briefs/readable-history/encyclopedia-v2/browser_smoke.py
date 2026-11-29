@@ -5,6 +5,7 @@ Run in repository with Playwright installed and Chrome available.
 Does not connect to any external sources and does not modify evidence.
 """
 from pathlib import Path
+import csv
 import re
 import sys
 from playwright.sync_api import sync_playwright
@@ -21,6 +22,12 @@ def check(name, test):
 
 def main():
     check("complete HTML artifact exists", FULL.is_file() and FULL.stat().st_size > 3_500_000)
+    records = HOME.parents[2] / "archive" / "records"
+    def canonical_count(name, field, pattern):
+        with (records / name).open(encoding="utf-8-sig", newline="") as fh:
+            return sum(bool(re.fullmatch(pattern, row[field].strip())) for row in csv.DictReader(fh))
+    expected_claims = canonical_count("claim-ledger.csv", "claim_id", r"C\d+")
+    expected_sources = canonical_count("source-register.csv", "source_id", r"S\d+")
     with sync_playwright() as p:
         browser = p.chromium.launch(channel="chrome", headless=True, args=["--no-sandbox"])
         try:
@@ -30,8 +37,8 @@ def main():
             page.goto(FULL.as_uri(), wait_until="load", timeout=45_000)
             page.locator("#counts").wait_for()
             text = page.locator("#counts").inner_text()
-            check("entire claims loaded", bool(re.search(r"\d+条事实", text)) and int(re.search(r"(\d+)条事实", text).group(1)) >= 2907)
-            check("complete source ledger loaded", bool(re.search(r"\d+条来源", text)) and int(re.search(r"(\d+)条来源", text).group(1)) >= 1533)
+            check("entire claims loaded", bool(re.search(r"\d+条事实", text)) and int(re.search(r"(\d+)条事实", text).group(1)) == expected_claims)
+            check("complete source ledger loaded", bool(re.search(r"\d+条来源", text)) and int(re.search(r"(\d+)条来源", text).group(1)) == expected_sources)
             check("continuous history rendered", page.locator("#main .process-body").count() > 0)
             check("nonempty 82-process reader", page.locator("button.process-tab").count() >= 82)
 
@@ -76,6 +83,11 @@ def main():
             check("West Kalimantan relief history opens", "C2990" in page.locator("#main").inner_text())
             page.goto(FULL.as_uri()+"#events/event-1968-westkal-refugee-committee", wait_until="load")
             check("West Kalimantan independent event opens", "难民" in page.locator("#main").inner_text())
+            check("all latest claim shards loaded", page.evaluate("window.HIST.claims.length") == expected_claims)
+            page.goto(FULL.as_uri()+"#read/pr-024a-local-work", wait_until="load")
+            check("women's labour history links implementing regulation", "C3051" in page.locator("#main").inner_text())
+            page.goto(FULL.as_uri()+"#sources/S1590", wait_until="load")
+            check("new labour regulation source opens", "Peraturan Pemerintah No. 4" in page.locator("#main").inner_text())
             check("no unhandled JavaScript errors", not errors)
         finally:
             browser.close()
