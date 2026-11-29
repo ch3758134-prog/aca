@@ -202,7 +202,7 @@ function processItem(x,idx){
   var orgs=(x.orgs||[]).map(function(id){var o=omap.get(id);return o?button(o.name,"organizations",id):tag(id,"warn")}).join("　");
   var refs=(x.claims||[]).map(function(id){return '<button class="linkbtn" data-go="chrono" data-id="'+E(id)+'">'+E(id)+'</button>'}).join(" &nbsp; ");
   var ext=(x.evidence_urls||[]).filter(function(z){return z&&safe(z.url)}).map(function(z){return '<a href="'+E(z.url)+'" target="_blank" rel="noopener noreferrer">'+E(z.label||"已定位的外部史料")+'</a>'}).join('；');
-  return '<article class="panel process" id="'+E(x.id)+'"><div class="kicker">历史过程 '+String(idx+1).padStart(2,"0")+'　'+E(x.period)+'</div><h3 class="process-title">'+E(x.title)+'</h3><div class="reader"><p>'+E(x.body)+'</p></div>'+
+  return '<article class="panel process" id="'+E(x.id)+'"><div class="kicker">历史过程 '+String(idx+1).padStart(2,"0")+'　'+E(x.period)+'</div><h3 class="process-title">'+E(x.title)+'</h3><div class="reader">'+String(x.body||"").split(/\n+/).filter(Boolean).map(function(p){return "<p>"+E(p)+"</p>"}).join("")+'</div>'+
   '<div class="process-related"><div><b>涉及的历史组织：</b> '+(orgs||'<span class="micro">本段不预设某组织为唯一主体</span>')+'</div>'+
   '<div><b>可继续调查的人物：</b> '+(persons||'<span class="micro">具体参与人尚未逐名整理</span>')+'</div>'+
   '<div><b>研究事实：</b> '+(refs||tag("该段尚未挂接单项事实编号","warn"))+'</div>'+(ext?'<div><b>可核查史料：</b>'+ext+'</div>':'')+'</div>'+
@@ -223,16 +223,19 @@ function renderProcesses(){
 
 function render930(){
  var groups=[
- ["政治危机的社会与制度背景","不同政治力量并不是为了九三〇事件才形成。先理解军政权力、土地关系、政党内部争论及群众组织的独立活动。",["pr-025","pr-026","pr-027","pr-027f","pr-027d","pr-028","pr-029"]],
- ["九三〇事件与国家权力变化","区分秘密联系、正式组织授权、公开政治声明和国家职权变化。",["pr-030","pr-031"]],
- ["地区社会与政治镇压","比较不同地区、企业、家庭与政治机构的实际经历，不把中央政治变化当作地方事实的全部解释。",["pr-032","pr-032a","pr-033a","pr-033b","pr-033e","pr-033f"]],
- ["地下组织、政治路线与海外联系","区分幸存干部的不同组织网络、公开政治总结及后出的当事人回忆。",["pr-033","pr-033c","pr-033d"]]
+ ["background","政治危机的社会与制度背景","军政权力、土地关系、政党内部争论及群众组织的独立活动。",["pr-024b","pr-025","pr-026","pr-027","pr-027f","pr-027d","pr-028","pr-029"]],
+ ["authority","九三〇事件与国家权力变化","秘密联系、正式组织授权、政治声明与国家职权的变化。",["pr-030","pr-031","pr-031-authority"]],
+ ["foreign","外部国家与国际关系","政策选择、外交记录、实际介入及其证据限度。",["pr-032-foreign-policy"]],
+ ["regions","地区社会与政治镇压","企业、地方机关、政治组织、农户与迁离家庭的不同经历。",["pr-032","pr-032a","pr-033a","pr-033b","pr-033e","pr-033f"]],
+ ["underground","地下组织、路线与海外联系","幸存干部的组织分化、政治总结及文本传播。",["pr-033","pr-033c","pr-033d","pr-034"]],
+ ["aftermath","拘押、家庭与社会制度的延续","国家制度、职业、居住、家庭及土地关系的长期改变。",["pr-035","pr-035a","pr-035b","pr-035c","pr-035d","pr-035e","pr-035f","pr-035g","pr-035h","pr-035i","pr-035j","pr-036a","pr-036d"]]
  ];
- var all=db.processes||[];
- return title("九三〇事件及其历史转折","专题阅读：政治社会条件、组织决策、国家权力、地区社会与地下运动。")+
- '<div class="notice">本专题从已登记的历史过程和事实库提取正文；不同来源的陈述不代表同等独立的证据。尚无原始文件支持的授权与因果关系，仍保留未证实状态。</div>'+
- groups.map(function(g,i){return '<section class="panel"><h3>'+E(g[0])+'</h3><p>'+E(g[1])+'</p><div class="process-items">'+g[2].map(function(id){var x=all.find(function(p){return p.id===id});return x?'<button class="process-tab" data-go="read" data-id="'+E(id)+'"><span>'+E(x.period)+'</span><span>'+E(x.title)+'</span></button>':''}).join("")+'</div></section>'}).join("")+
- '<div class="panel"><h3>关键人物、组织与原始证据入口</h3><p>'+["person-sukarno","person-aidit","person-suharto","person-sjam","person-sudisman","person-rewang","person-ruslan-widjajasastra","person-ismail-bakri"].map(function(id){var p=db.people.find(function(x){return x.id===id});return p?button(p.title,"people",id):""}).join("　")+'</p><p>'+["pki","pkipolitburo","special","g30s","tni","pki-emergency-cc-1967","ccpkiabroad"].map(function(id){var o=omap.get(id);return o?button(o.name,"organizations",id):""}).join("　")+'</p><p>'+button("1965年事实与来源","chrono","1965")+'　'+button("1966年事实与来源","chrono","1966")+'　'+button("独立事件档案","events","")+'</p></div>';
+ var all=db.processes||[], selected=groups.find(function(g){return g[0]===state.id;});
+ var tabs='<div class="chapter-nav"><button class="btn '+(!selected?"active":"")+'" data-go="g30s">全部专题</button>'+groups.map(function(g){return '<button class="btn '+(g===selected?"active":"")+'" data-go="g30s" data-id="'+E(g[0])+'">'+E(g[1])+'</button>'}).join("")+'</div>';
+ var overview='<div class="panel"><h3>怎样理解九三〇及其历史转折</h3><div class="reader"><p>九三〇并不是独立于印度尼西亚社会的突发事件。理解它需要同时考察指导民主下的国家机关、陆军和群众组织各自的地位，土地与劳资关系，以及不同政治力量面对现实矛盾时的选择。不能把后来被镇压者一律视作事件参加者，也不能由后来的政治结局倒推所有此前的动机。</p><p>本专题依照上述问题组织现有正文，区分政治宣言、实际决定、国家法律、外交文书与个人经历。阅读时可直接展开相关历史叙述，再沿人物、组织和正式C/S编号追溯证据。政治事件并不等于完整社会历史。</p></div></div>';
+ var entities='<div class="panel"><h3>核心人物与组织档案</h3><p>'+["person-sukarno","person-aidit","person-suharto","person-sjam","person-sudisman","person-rewang","person-ruslan-widjajasastra","person-ismail-bakri"].map(function(id){var p=db.people.find(function(x){return x.id===id});return p?button(p.title,"people",id):""}).join("　")+'</p><p>'+["pki","pkipolitburo","special","g30s","tni","pki-emergency-cc-1967","ccpkiabroad","pki-sudisman-jakarta-1966","pki-bakri-bandung-1966"].map(function(id){var o=omap.get(id);return o?button(o.name,"organizations",id):""}).join("　")+'</p><p>'+["event-foreign-channels","event-foreign-1965","event-supersemar","event-pertanu-petani-1966-land-defense","event-1968-westkal-refugee-committee"].map(function(id){var ev=db.events.find(function(x){return x.id===id});return ev?button(ev.title||ev.name||id,"events",id):""}).join("　")+'</p><p>'+button("1965年事实","chrono","1965")+'　'+button("1966年事实","chrono","1966")+'　'+button("1967年事实","chrono","1967")+'</p></div>';
+ return title("九三〇事件及其历史转折","政治社会条件、组织决策、国家权力、地方社会与地下运动。")+tabs+(!selected?overview:"")+entities+
+ (selected?[selected]:groups).map(function(g){return '<section class="topic-section"><div class="head"><h2>'+E(g[1])+'</h2><p>'+E(g[2])+'</p></div>'+g[3].map(function(id){var x=all.find(function(p){return p.id===id});return x?processItem(x,all.indexOf(x)):'<div class="notice">历史过程待同步：'+E(id)+'</div>'}).join("")+'</section>';}).join("")+tabs;
 }
 
 function renderRead(){var cc=db.chapters,cur=cc.find(function(x){return x.id===state.id})||cc[0];state.id=cur.id;return title("印度尼西亚共产主义运动：连续历史阅读","先读实际历史叙事，再沿人物、组织、事件和同期证据继续深入。旧版14章正文已完整迁入；其尚未充分展开的环节会在组织和事实记录中继续校勘。")+stats()+'<div class="notice">当前是百科结构重构版，并非声称14章历史研究已经穷尽。日期不等于预设结局，人物任职与事件参加者必须依据各时期材料认定。</div><div class="panel"><div class="kicker">选择阅读段落</div><div class="chapter-nav">'+cc.map(function(c,i){return '<button class="btn '+(cur.id===c.id?"active":"")+'" data-go="read" data-id="'+E(c.id)+'">'+String(i+1).padStart(2,"0")+'</button>'}).join("")+'</div><div class="line"></div><p class="micro">当前：'+E(cur.title)+'</p><div>'+button("查询该时期的事实","chrono",cur.years[0]||"")+'　'+button("查看组织与成员","organizations","")+'　'+button("查看人物档案","people","")+'</div></div><article class="panel reader">'+cur.html+'</article><div class="panel"><h3>继续查阅</h3><p class="micro">文中旧链接连接到原有完整人物、事件及来源注释；新组织与同期事实记录可按照具体姓名、日期和机关检索。</p>'+button("同期事实记录","chrono",cur.years[0]||"")+'　'+button("来源台账","sources","")+'　<a href="../indonesia-left-history-detailed-archive-1830-2026.html">较详细的既有档案阅读版</a></div>'}
@@ -277,7 +280,7 @@ function renderCoverage(){var a=db.coverage.filter(function(x){return hits([x.id
 function draw(){document.getElementById("page-title").textContent=labels[state.view]||"连续阅读";document.getElementById("counts").textContent=db.claims.length+"条事实 · "+db.sources.length+"条来源";menu.querySelectorAll("[data-view]").forEach(function(b){b.classList.toggle("active",b.dataset.view===state.view)});
 var f={g30s:render930,read:renderProcesses,legacy:renderRead,chrono:renderChrono,organizations:renderOrgs,people:renderPeople,events:renderEvents,sources:renderSources,coverage:renderCoverage}[state.view]||renderRead;main.innerHTML=f();var input=document.getElementById("q");if(input){input.onkeydown=function(e){if(e.key==="Enter"){state.q=input.value;state.page=0;draw()}};input.onchange=function(){state.q=input.value;state.page=0;draw()}}["from","to"].forEach(function(id){var el=document.getElementById(id);if(el)el.onchange=function(){state[id]=el.value;state.page=0;draw()}})}
 function go(view,id){state.view=view;state.id=id||"";state.q="";state.from="";state.to="";state.page=0;location.hash="#"+view+(id?"/"+encodeURIComponent(id):"");draw();window.scrollTo(0,0)}
-function syncHash(){var m=decodeURIComponent(location.hash.slice(1)).split("/");if(labels[m[0]]){state.view=m[0];state.id=m[1]||"";state.page=0}}
+function syncHash(){var m;try{m=decodeURIComponent(location.hash.slice(1)).split("/")}catch(e){m=["read"]}if(labels[m[0]]){var id=m[1]||"";if(state.view!==m[0]||state.id!==id){state.q="";state.from="";state.to="";state.page=0}state.view=m[0];state.id=id}}
 document.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;if(b.dataset.view){go(b.dataset.view,"");return}if(b.dataset.go){go(b.dataset.go,b.dataset.id||"");return}if(b.dataset.expand){var x=document.getElementById("f"+b.dataset.expand);if(x)x.classList.toggle("expanded");return}if(b.dataset.page){state.page=Math.max(0,state.page+Number(b.dataset.page));draw();window.scrollTo(0,0);return}if(b.hasAttribute("data-clear")){state.q="";state.from="";state.to="";state.id="";state.page=0;draw()}})
 window.addEventListener("hashchange",function(){syncHash();draw()});
 syncHash();
