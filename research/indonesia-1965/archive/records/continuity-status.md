@@ -2014,3 +2014,11 @@ GOAL保持ACTIVE / OPEN-ENDED；本状态所载SHA是写入状态之前最后一
 Fic本书称其1971访印由Nugroho Notosusanto安排，并由TEPERPU成员Djiwo Sugondo在办公室提供、分类文件；TEPERPU即Tim Pemeriksa Pusat，属于Kopkamtib体系。Dake《The Sukarno File》附录VIII逐字收入中央调查组对总统助理Widjanarko的讯问。1970-10-22第25问中，Widjanarko说自己未看见Njoto是否把Aidit信交给苏加诺，只听Sabur和Bandrio说确有其事，并回忆信中六项政策点。这与Fic故事有重合，但处于同一军方调查机构环境，不能当作独立原件互证；它证明的是当时的调查记录包含一项转述，而不是交信被直接目击或信件认证。
 
 新增S1604、Q607、CV667；chronology和中央领导审计备忘已加入这一层依赖说明。还待取件：Widjanarko 1970-10-22与10-03讯问原件、Sabur/Bandrio关于递信的笔录、Bogor秘书处收文/议程、Fic 1968及1971访问记录和原件交接单。没有这些材料前，不将2日与6日两条信件链合并，不把相似的政策要点误作文本同一性。GOAL仍ACTIVE / OPEN-ENDED。
+
+**补充核验｜Sujoto退信与ANRI档案检索路径（2026-11-29 UTC）**
+
+Anderson/McVey 1971版注127把Sujoto关于10月2日晚接信、10月3日退信的叙述引向《Patriot》1965年11月24日；该报原版仍未取得。Dake写“Lukman 10月6日递信”时脚注直接引CIA/SRS第94页，因此Dake不是第二个独立确认。CIA自己说信似乎抵达且“可能”由Lukman带去，同时对Aidit事后行踪的主要信息源是一位被军方讯问的躲藏同伴；公开报告没有信件传真或交接记录。早期退信说与后来的6日送达说仍构成矛盾。
+
+ANRI 2015《国家秘书处档案清册》Aidit索引指向第2128号：1965年9月30日至10月1日苏加诺、Omar Dani、Supardjo、Aidit的两页原始行程图；可在ANRI阅览室按清册名与编号申请。该件不包含10月2—6日行程。ANRI总统档案指南另列PFN电影SK 71《Tjiptakan Suasana Tertib dan Tenang》，1965年制作，10分19秒，目录标有Betacam 0241/0154和DVD 0241 RK/2015 Track 1；指南时间码描述10月6日Bogor内阁会议镜头及记者答问，但影片剪辑/声轨与会议原话尚未核验。
+
+新增S1605、S1606、Q608、CV668；chronology及本审计备忘录已续记。原件、影像、内阁议程/速记、总统秘书处收文登记、《Patriot》原版均未得到；依赖关系及未解决项仍开放。GOAL维持ACTIVE / OPEN-ENDED。
