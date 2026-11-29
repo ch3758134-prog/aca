@@ -2007,3 +2007,10 @@ GOAL保持ACTIVE / OPEN-ENDED；本状态所载SHA是写入状态之前最后一
 4. 将两版文本逐段与CIA五点摘要、Fic附录和会议记录比对，记录不同措辞和新增信息，不以相似内容等同文本相同。
 
 当前正式claim-ledger.csv仍不可读，不新造C编号。仓库唯一研究分支不变，GOAL继续ACTIVE / OPEN-ENDED。
+
+
+**补充核验｜TEPERPU依赖链与Widjanarko记录（2026-11-29 UTC）**
+
+Fic本书称其1971访印由Nugroho Notosusanto安排，并由TEPERPU成员Djiwo Sugondo在办公室提供、分类文件；TEPERPU即Tim Pemeriksa Pusat，属于Kopkamtib体系。Dake《The Sukarno File》附录VIII逐字收入中央调查组对总统助理Widjanarko的讯问。1970-10-22第25问中，Widjanarko说自己未看见Njoto是否把Aidit信交给苏加诺，只听Sabur和Bandrio说确有其事，并回忆信中六项政策点。这与Fic故事有重合，但处于同一军方调查机构环境，不能当作独立原件互证；它证明的是当时的调查记录包含一项转述，而不是交信被直接目击或信件认证。
+
+新增S1604、Q607、CV667；chronology和中央领导审计备忘已加入这一层依赖说明。还待取件：Widjanarko 1970-10-22与10-03讯问原件、Sabur/Bandrio关于递信的笔录、Bogor秘书处收文/议程、Fic 1968及1971访问记录和原件交接单。没有这些材料前，不将2日与6日两条信件链合并，不把相似的政策要点误作文本同一性。GOAL仍ACTIVE / OPEN-ENDED。
