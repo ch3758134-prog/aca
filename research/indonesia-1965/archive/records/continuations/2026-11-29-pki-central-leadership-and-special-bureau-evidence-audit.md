@@ -42,3 +42,8 @@ Sudisman的《责任分析》是1967年7月21日特别军事法庭上的被告�
 - S1331: Political Bureau attributed self-criticism, Sept. 1966 text; later 1971 collected edition and digital transcription. Use as post-defeat party diagnosis, not contemporaneous operational order.
 - S135: U.S. Embassy Jakarta telegram 1184, 26 Oct. 1965, FRUS vol. XXVI doc. 161; https://history.state.gov/historicaldocuments/frus1964-68v26/d161.
 - Unregistered retrieval lead (no source ID assigned): Sujono Pradigdo testimony in the 1967 Sudisman and Supardjo Mahmilub dossiers, cited in *Journal of Southeast Asian Studies* 2010 article footnote 28, DOI https://doi.org/10.1017/S0022463410000051. Do not treat the article citation as the testimony itself.
+## 五、10月1—15日的公开口径：组织层级、日期与行动不能混同
+
+重新核对S115收录的同期公开文本后，10月1日东爪哇Pemuda Rakjat领导层声明（编号156/V/PDB/65）称全东爪哇75万名成员支持九三〇运动及各地革命委员会；编者注说文本依据《Berita Yudha》10月7日刊本，声明本身署10月1日。10月4日北苏门答腊PKI委员会则说，对严重事件不应仓促表态，并以总统信息为处置依据。10月5日Jogjakarta地区委员会引用中爪哇委员会10月1日指示，称事件是陆军内部问题、党没有参与；它还记录10月4日Jogjakarta PKI及群众组织办公室遭破坏。中央政治局文本署10月5日，支持苏加诺信息，称中央委员会不介入，并说被列入革命委员会的党员事前没有被告知、也未同意；编者称其印尼语/爪哇语版本见《Ariwarti Waspada》10月8、9日。中爪哇10月7或8日公开呼吁则要求在地方执行政治局声明、保持秩序并解散当地革命委员会。
+
+这些文本显示的是公开回应随地点、组织级别和日期变化：青年组织的直接支持，地区党组织的观望或“不参与”公式，以及中央政治局后来支持苏加诺解决方针。它们是公开政治立场和命令/倡议文本，不是私下会议纪要，也不能单凭它们证明某地成员是否在10月1日前收到秘密指令。特别是，S260所称“政治局10月6日声明、党不知道”，与S115所载“10月5日声明、中央委员会不介入”有日期和命题表述差异：S115没有直接说Aidit或每位领导人事前不知情；S260的“全党不知情”是Sudisman对那份公开立场的更宽阐释，并在同一篇陈述中承认Aidit已向政治局谈及军官行动。这既不能简单证明声明为真，也不应把其文字夸大成声称所有PKI领导层毫不知情。[S115;S260;S253]
