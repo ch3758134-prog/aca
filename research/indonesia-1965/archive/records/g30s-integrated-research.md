@@ -415,3 +415,33 @@ Yosef Djakababa 2013年关于初期清洗政策的论文直接列出1965年10月
 [A68] National Security Archive, 2017 collection documents 14 & 17, https://nsarchive.gwu.edu/briefing-book/indonesia/2017-10-17/indonesia-mass-murder-1965-us-embassy-files （馆藏说明与引文，未取得电报全部影像）。
 [A69] Yosef Djakababa, The Initial Purging Policies after the 1965 Incident at Lubang Buaya, 2013, https://doi.org/10.1177/186810341303200302 （正文有关Dwikora内阁、军方指令段已读；原始指令未获）。
 本轮公开英文检索及印尼政府法令；来源号为内部定位，未声称已正式并库。整体OPEN。
+
+
+## 十四、第八轮：检验纳萨贡政府、所谓将领委员会与事后政治分歧（2026-11-29）
+
+### 1. 将长期战略与具体事件联系起来的补充证言
+
+Roosa第五章印刷p166（截图核对）注64引原政治局委员、SOBSI负责人穆尼尔1973年辩护词：艾地曾向他解释，革命委员会的政治作用包括促成纳萨贡内阁的形成。其证言与苏贝克蒂关于委员会初期构想的记述可以交叉；两人皆有为自己和党辩护的动机，不能当作正式决议。这使1963年党中央提出的内阁要求[A35]与1965年部分领导人的政治构想之间出现实际证言桥梁，而不只是研究者推断。仍不能用它抹去运动公开宣布的新权力关系与此前政策的差异，也不能把Roosa关于宣言形成变化的解释写成已经证实的事实。[A62，补充pp166–167；穆尼尔原辩护词未取得。]
+
+### 2. 将领委员会：三个问题不能混为一谈
+
+第一，陆军确有军官人事咨询制度；第二，部分军方高层讨论如何抵制政治影响及应对危机；第三，是否存在已经决定推翻总统的具体政变计划。Helen-Louise Hunter《Sukarno and the Indonesian Coup》的可见文字将人事机构与高级军官非正式讨论区别开来，但认为没有证据证实其策划政变，同时提出苏加诺预先知情的推论。该著作高度依赖事后材料，且其作者论断与Roosa解释存在差异。不能仅凭委员会名称、人事会议或政治利益冲突证明第三项，也不能因第三项未证实便否认前两项及真实政治矛盾。[A70]
+
+1965年8月18日美国国务院会谈纪要[A59]直接回读：美方并未把苏加诺继承危机的结局视为确定，讨论了冲突或妥协两种可能。这是事件前的真实政治观察，却并不能证明印共、苏加诺或陆军所掌握信息的全貌。1965年10月26日使馆电报[A65]的脚注2另载10月28日CIA对运动的解释，仍称印共领导层角色不清楚。由同一政府不同机构的表述差异，可避免把使馆责任判断视作无争议的档案事实。
+
+### 3. 研究失败后的政治清算时，区分国内行动与外部介入
+
+FRUS d172，1965年11月9日CIA备忘录，全文第1、2、3、5、6、8、9段，重新直接核读。美方认为当时陆军领导层的法律地位和实际控制仍未稳定，报告印尼军方寻求秘密援助，并讨论美国政策利益，同时第8段并不建议当时即行提供所讨论的物资。结合已有1965年12月2日d179资金建议[A18]，应分别建立请求、政策讨论、批准、交付及结果的证据，不能用后期援助的证据倒推美国策划九三〇运动，也不能因缺少具体交付凭证而否认美方对清算的支持立场。d172对印共地方抵抗的描述属于美国情报判断，须有当地独立证据。[A71]
+
+### 4. 继续核原始制度材料的路径
+
+ANRI总统演讲档案目录、BPIP苏加诺讲话索引列有1965年5月28日陆军指挥官会议讲话、6月1日Nasakom干部教育讲话、6月17日海军领导会议讲话、7月29日空军纪念日讲话、8月17日Takari国庆讲话和10月3日全国广播等；这些不是已取得全文。把1965年此前的政治政策与危机期间总统声明交叉，不只阅读事后归因。1965年6月1日《Nasakom Adalah Benar》已有公开扫描书目，仍须核正文。[A72]
+
+ANU Harold Crouch档案馆藏AU ANUA 664包含研究笔记、军官访谈及地方行政材料；《The Army and Politics in Indonesia》可作为军队制度史专题入口。[A73] 目前仅打开索引摘录，未阅读档案原件。下一轮应核查苏加诺1965年讲话原文、军方国家机构的实际职权、1965年地方政治与经济活动及运动失败后的制度变化，并对现有核心认识进行反证审查。研究尚未完成。
+
+[A70] Helen-Louise Hunter, Sukarno and the Indonesian Coup, https://www.academia.edu/50956461/Sukarno_and_the_Indonesian_Coup （检索可见pp123,128–129,179相关文字；非同期记录，未独立核原书引证）。
+[A71] FRUS XXVI d172, 9 Nov 1965, https://history.state.gov/historicaldocuments/frus1964-68v26/d172 （全文直接核读；既有S155，同源不新增正式编号）。
+[A72] ANRI总统讲话目录 https://anri.go.id/download/daftar-arsip-pidato-presiden-sukarno-19581967-1608091645 ；BPIP https://jdih.bpip.go.id/common/dokumen/sukarnogeopolitik_opt.pdf ；1965年6月1日讲话扫描书目 https://commons.wikimedia.org/wiki/File:Nasakom_Adalah_Benar.pdf （本轮均为索引摘录/扫描书目，未读原件）。
+[A73] Crouch, The Army and Politics in Indonesia, https://muse.jhu.edu/book/73281 ；ANU档案 https://archivescollection-css.anu.edu.au/index.php/records-of-harold-crouch （书目与馆藏索引，未取得原件）。
+
+本轮关键问题是政治判断形成的实际证据，而不是再扩充百科篇幅。已确认自动研究任务处于启用状态，按小时触发，不能等同连续不间断运行；接续时先读本文件最新版本，继续推进而非重复检索已定位条目。
