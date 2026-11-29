@@ -492,3 +492,20 @@ Matthew Woolgar 2025年专著第二章pp88–129的OUP摘要强调指导民主�
 [A81] Woolgar OUP chapter 2 https://doi.org/10.1093/oso/9780198954446.003.0003 ，摘要，及第三章 https://academic.oup.com/book/60018/chapter-abstract/513523869 ，搜索摘要，打开重定向失败；同一专著A50，非独立作者证据。
 [A82] Heirs to What Had Been Accomplished: D.N. Aidit, the PKI, and Maoism, 1950–1965, https://www.cambridge.org/core/journals/modern-intellectual-history/article/abs/heirs-to-what-had-been-accomplished-d-n-aidit-the-pki-and-maoism-19501965/BE78BB30F384953AD5FFA3C55F31BA7F ，摘要及刊期，全文未读。
 本轮真实检索围绕印尼文党内报告题名、组织会议、代表机关刊物、土地补偿法、恩约托及苏迪斯曼文献、区域组织史，新增A号是专题来源定位（含重复既有来源，不算独立来源总数），未并入正式台账。下一轮继续重点PKI而非扩大外围叙事。
+
+
+## 十六、HTML整合与缺口继续研究（2026-11-29）
+
+用户要求：允许真实的逻辑、事实空洞存在；不能强行跨越、用不解释代替解释，也不能把缺口当作停止研究的理由。已直接更新 encyclopedia-v2 的 processes-02.js、processes-03.js、app.js、style.css、index.html；同一过程数据供连续阅读与印共/九三〇专题使用。原有历史节点ID保留，新增内容插入对应历史过程，未完成的因果链以正文中的“研究缺口｜”段落标明，明确缺什么、为何不能推断、下一步核什么。新增文献尚未全部正式登记C/S编号，使用可复查来源链接，不虚造台账编号。HTML不是最终成稿。
+
+### 本轮补查：1965年五月全会日期冲突及地方组织实际工作
+
+公开检索查询："Perhebat ofensif revolusioner disegala bidang" Aidit 1965 full text；"Berofensif dibidang pelaksanaan plan 4 tahun partai" Sudisman 1965 PDF；Aidit May 1965 fourth plenum central committee PKI political report May 1965 Mortimer Indonesian communism；Woolgar PKI "12 May 1965" Harian Rakjat。WorldCat出版题名仍记5月11日（A79），但既有S133/ANRI BTI档案目录第241号卷注明5月3日，印刷pp83—84两页影像均已核，原卷未取得，不能确定是不同版本、不同日期或著录差错。Woolgar 2025第2章注122定位《Harian Rakjat》1965年5月12日第1版，此为二手引证定位，未读原报。此前叙事中固定5月11日的表述修为五月，保留两种日期待查，不虚称解决。
+
+同一目录第240号卷登记45周年纪念材料；242号卷登记西爪哇组织6月26日的五月基层工作总结；243号卷登记7月9日农民会议讲话；245号卷登记8月1—5日全国农民工作会议有关材料。第251号卷为1957年2月25日西爪哇农会关于互助内阁及国民委员会的信；252号卷为1962年11月2日至1965年3月22日关于纳萨贡内阁及茂物宣言往来文件；254号卷为1963年12月26日农会中央致有关部长的纳萨贡化主张。印刷pp83、84、86、87四页影像核对完成，卷宗正文均未取得。该材料为正式路线、群众组织实际政治工作与危机前中央和地方关系提供具体追查入口，而非已经证实每项行动或计划结果。
+
+来源：ANRI BTI目录 https://anri.go.id/download/ra-112.-inventaris-arsip-barisan-tani-indonesia-19471965-1770710472 （已登记来源，不另增重复S号）；WorldCat https://search.worldcat.org/title/6015109 ；Woolgar专著 https://doi.org/10.1093/oso/9780198954446.003.0003 。本轮原始目录影像核对4页，不等于取得4卷原件。
+
+### 后续续接
+
+保持OPEN。最优先同时追查1965年五月报告原件、日期冲突、地方组织工作总结、1951重建的承接、军事政治关系的实际性质、政治局与中央的授权证据，以及事后组织损失和分化。每次取得新证据时更新对应正文中的历史段落，实质填补或缩小原缺口；未解决的断点保持可见。不得只在底稿新增批次而长期不更新HTML，不以缺口提示或资料数代替研究。
