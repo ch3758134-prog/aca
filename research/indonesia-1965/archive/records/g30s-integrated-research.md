@@ -445,3 +445,50 @@ ANU Harold Crouch档案馆藏AU ANUA 664包含研究笔记、军官访谈及地�
 [A73] Crouch, The Army and Politics in Indonesia, https://muse.jhu.edu/book/73281 ；ANU档案 https://archivescollection-css.anu.edu.au/index.php/records-of-harold-crouch （书目与馆藏索引，未取得原件）。
 
 本轮关键问题是政治判断形成的实际证据，而不是再扩充百科篇幅。已确认自动研究任务处于启用状态，按小时触发，不能等同连续不间断运行；接续时先读本文件最新版本，继续推进而非重复检索已定位条目。
+
+
+## 十五、第九轮：以PKI自身的政治实践为中心——代表机关、干部工作、领导层认识与危机决策（2026-11-29）
+
+### 1. 不能从1965年结局倒推印共1959—65年只是等待军事行动
+
+本轮直接打开1964年《PKI dan Perwakilan》（印共与代表机关）合集的扫描OCR，刊物自述为研究印共在代表机关中实际工作的杂志。1964年第1期目录列Nungtjik A.R.、B.O. Hutapea、Suprapto、M. Kasim等作者，编辑名单包括Nungtjik A.R.、Suhaimi Rachman、M. Zailani、Sidik Kertapati等（其中一姓名OCR不清，暂不录）。出版者Jajasan Pembaruan；复刊说明称此前因战时状态下出版许可及纸张配额重审而停刊。这是党在国家政治参与中的实际组织活动与物质限制的同期记录，不是党报对全国情况的独立证明。[A74，OCR 1–99行]。
+
+同一期Nungtjik A.R.记1963年9—10月议会代表团访问朝鲜民主主义人民共和国、越南民主共和国、中国、柬埔寨，由卢克曼领导，成员包括PNI、宗教界、共产党、军人和工人代表。由此可以认识印共的部分国际关系经由国家代表机构开展，不能一律认作秘密党际联系。所述访问效果是代表本人的评价，须核议会公报及访问国资料。另一期文末列1964年7月全国会议后出版的卢克曼统一战线报告、苏迪斯曼组织工作报告、Djoko Sudjono四年计划报告。[A74，223–281、14664–14685行]。这些是实际出版与研究线索，尚未取得后三种报告正文。
+
+### 2. 1964年土地补偿立法提供国家权力理论的实际检验
+
+Kasim在《PKI dan Perwakilan》撰文记1964年4月29日DPR-GR全体会议通过原1963年第5号代法律政府条例，除共产党代表及部分功能团体外，其他团体接受或不反对。该作者明确认为共产党的政策主张未能通过议会充分落实，批评补偿形式、国家财政负担与投机风险，并区分反对方及中间立场。[A74，6676–6755、6764–6780、7178–7293行]。它不能代替议会表决名册，但提供当时党内工作者对于立法受挫的直接认识。
+
+交叉核对政府1964年第6号法律官方PDF文本[A75]，第1条授权土地改革基金在政府担保下发行不超过征地补偿额90%的债券；第2条规定年息5%，第3条规定最长12年偿付并可用生产设备及/或现金，第6条限制以债券作为信贷抵押并允许有条件例外。1963年第5号条例第2条原为年息6%。新法说明的政策目标包括将原土地所有者的投资转向轻、中型工业，同时限制投机。原法律明确存在实质修改，不能把Kasim批评写成完全没有变化，也不能把法定限制当作实际消除了投机。法定补偿与农民支付负担、实际征地与债券兑付须分别研究；没有支付账簿，不估计实际国家支出。法律说明承认已有部分土地分配，但没有本段所需的地区分配数字。[A75,A76]
+
+该案例使1963年印共提出扩大国家权力内进步力量的理论与1964年实际议会斗争相连接：党能组织代表、提出政策、公开批评，但不必然能主导每个具体政策。它还可与BTI争取实施既有土地法律、国家土地改革委员会制度及1964年第21号土地改革法院法律联读。不同政策争议和地方行动的先后、联系与效果仍需个案证据；不能把议会受挫直接等同产生G30S的原因。
+
+### 3. 领导层理论及日常工作不能被事后派系标签取代
+
+恩约托1964年6月3日在Aliarcham社会科学院演讲，6月9—10日《Harian Rakjat》刊节选，1965年有英文出版。该文讨论马列主义本土化、思想教育、以实际调查判断情况，并公开肯定艾地1957年报告和农村调查。其言论与艾地1964年全国会议报告、党内四年计划可比较。[A77] 这一同期公开文本既不能证明两人私下无分歧，也不能支持将恩约托简单定义为反艾地或拒绝党的群众工作。1964年CIA内部评估提出领导层存在政策节奏分歧，但其来源与细节尚待独立核查；不将情报机关假设升级为确定派系事实。
+
+直接核读苏迪斯曼1967年7月21日《责任分析》（Analysis of Responsibility）第III部分及个人责任部分。[A78] 他明确承认艾地在政治局及其常委机构讨论过所谓进步军官的政治军事行动，并承认有限范围的党内支持，同时否认中央全体会议已决定由党整体发动该行动。这比笼统说印共完全不知情更符合其证言。证言出自军事法庭，包含承担政治责任、为死去同事与全党辩护的明确目的；不能凭它直接确定全部高层知情范围，也不以苏迪斯曼的事后表述重构具体暴力行动。其关于统一战线中政治独立性与国家权力的反思，应和1963年报告、1964年立法实践及1966年政治局署名自我批评同时对照。此前第七轮的解释需强化：无全体中央正式决议，不等于无党内干部参与或无政治局层级讨论；同样，有限参与不证明全党或群众组织集体责任。
+
+### 4. 1965年5月的党内实际会议是本研究的下一个关键连接点
+
+已明确定位1965年5月11日第四次中央扩大全会的艾地政治报告《Perhebat ofensif revolusioner disegala bidang!》，以及同次全会上苏迪斯曼关于四年计划的23页报告。世界图书馆联合目录、Bibliotheca Marxista及ANRI BTI档案目录检索相互支持书目存在。[A79,A80] 目前未取得正文：苏迪斯曼书目页没有全文；Pustaka Langka索引显示艾地报告可读，但直接打开403。不得从标题“攻势”推导特定军事行动授权。此处必须继续追查完整报告和大会决议、当年Harian Rakjat原报，核中央在1965年春季的具体政治、经济及组织议程，而不是再次只依赖事后庭审解释。
+
+### 5. 用近期区域组织史检验研究方向
+
+Matthew Woolgar 2025年专著第二章pp88–129的OUP摘要强调指导民主时期组织扩张与内部层级分化并行，研究土地改革、特别局及1965年事件；第三章摘要强调群众组织与党关系同时具有层级性、共同政治认同和多样性。[A81] 这与[A74]当年代表机关工作及[A35]中央对组织建设的认识形成值得追查的交叉方向。摘要不是全章正文，不能据其确定某个特别局成员、组织实际控制程度或特定地区行动。另见Modern Intellectual History 20(3), 2023, pp883–911关于艾地、卢克曼对毛主义的本土化研究摘要[A82]；其对合法协作道路的分析需与党自己的土地纲领、政治联盟及军政联络史相互检验，不把毛主义归属或中苏分裂立场直接推导为1965行动决议。
+
+### 6. 整合修订与下一步
+
+印共自身的连续历史研究须贯通：1951—54领导层及党章形成；1954—59土地、劳动、统一战线与选举政策；1959—65国家参与中的制度化工作和实际受限案例；各级组织、群众组织与秘密军事政治工作的授权差异；1965危机中高层政治选择及随后党组织的损失与重组。当前最有价值的缺口不是再写一份军事准备概述，而是补齐1965年五月正式会议文件、1964年组织及统一战线报告、基层组织实际工作、印共不同领导人的同期观点；与Roosa、Hindley、Mortimer、Woolgar及原始文献进行独立交叉核验。保留1945—51组织承接与1966—68地下历史的主链。整体OPEN。
+
+本轮公开检索及来源访问状态：
+[A74] 《PKI dan Perwakilan》，1964合订扫描，Indiana University馆藏标识，https://upload.wikimedia.org/wikipedia/commons/8/85/PKI_dan_perwakilan.pdf 。OCR页首及上述行号直接读取；截图因11.6MB内容过大失败，未目视核原页，须核Kasim文章具体期号页码及议会原始纪要。来源可进一步检索财政、石油合同、地方代表机构、土地改革法院等文章。
+[A75] UU 6/1964 官方PDF，https://peraturan.go.id/files/UU0061964.pdf ，第1–6条及总说明文本直接读，第二页截图超时；官方索引 https://peraturan.bpk.go.id/Details/50247/uu-no-6-tahun-1964 。
+[A76] Perpu 5/1963 官方索引 https://peraturan.bpk.go.id/Details/53736/perpu-no-5-tahun-1963 ，条文转录 https://bernegara.id/documents/peraturan-pemerintah-pengganti-undang-undang-perpu-no-5-tahun-1963 ，直接核第1–2条；未读影像。
+[A77] Njoto, Strive for the Victory of the Indonesian Revolution With the Weapon of Dialectical and Historical Materialism, 1964, https://www.marxists.org/history/indonesia/1964-NjotoStrive.htm ，英文转录直接读，第一节及农村调查段；印尼文原报未得。CIA 1964评估仅检索摘录，不据此登记派系判断。
+[A78] Sudisman, Analysis of Responsibility, 21 Jul 1967, https://www.marxists.org/history/indonesia/1967-SudismanAnalysis.htm ，直接核相关部分；非同期会议纪要，法庭证言。
+[A79] 艾地1965政治报告，https://search.worldcat.org/title/6015109 ，书目；https://langka.logosid.app/organisasi/abri?hal=2 索引，打开403；ANRI BTI目录搜索摘录 https://anri.go.id/download/ra-112.-inventaris-arsip-barisan-tani-indonesia-19471965-1770710472 ，本轮未取得卷宗。
+[A80] Sudisman, Berofensif dibidang pelaksanaan plan 4 tahun partai, 1965, https://bibliothecamarxista.org/book/jajasan-pembaruan/berofensif-dibidang-pelaksanaan-plan-4-tahun-partai-1965 ，书目页打开，23页，OCLC4884721、HathiTrust000472445；无全文。Lukman 1964报告书目 https://bibliothecamarxista.org/book/jajasan-pembaruan/untuk-perbaikan-pekerdjaan-front-persatuan-nasional-singkatan-pidato-kepada-konf 。
+[A81] Woolgar OUP chapter 2 https://doi.org/10.1093/oso/9780198954446.003.0003 ，摘要，及第三章 https://academic.oup.com/book/60018/chapter-abstract/513523869 ，搜索摘要，打开重定向失败；同一专著A50，非独立作者证据。
+[A82] Heirs to What Had Been Accomplished: D.N. Aidit, the PKI, and Maoism, 1950–1965, https://www.cambridge.org/core/journals/modern-intellectual-history/article/abs/heirs-to-what-had-been-accomplished-d-n-aidit-the-pki-and-maoism-19501965/BE78BB30F384953AD5FFA3C55F31BA7F ，摘要及刊期，全文未读。
+本轮真实检索围绕印尼文党内报告题名、组织会议、代表机关刊物、土地补偿法、恩约托及苏迪斯曼文献、区域组织史，新增A号是专题来源定位（含重复既有来源，不算独立来源总数），未并入正式台账。下一轮继续重点PKI而非扩大外围叙事。
