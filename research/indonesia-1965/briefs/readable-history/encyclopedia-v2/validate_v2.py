@@ -66,8 +66,11 @@ def official_rows(name: str, key: str) -> dict[str, dict]:
 
 
 def validate() -> tuple[dict, dict]:
+    claim_files = sorted((p.name for p in (HERE / "data").glob("claims-*.js")
+                          if re.fullmatch(r"claims-\d+\.js", p.name)),
+                         key=lambda name: int(name.split("-")[1].split(".")[0]))
     data = merge(
-        "claims-01.js", "claims-02.js", "claims-03.js",
+        *claim_files,
         "sources.js", "coverage.js", "people.js",
         "people-extra.js", "people-extra2.js",
         "events.js", "events-extra.js", "organizations.js", "organizations-extra.js",
@@ -165,7 +168,7 @@ def validate() -> tuple[dict, dict]:
             if k not in full or v != full[k]:
                 errors.append(f"Portable {name} {k} is stale or noncanonical")
     required = set()
-    for item in data["roles"] + data["relations"] + data["processes"]:
+    for item in data["roles"] + data["relations"] + data["processes"] + data["events"]:
         required.update(item.get("claims", []))
     for cid in required:
         if cid not in pc:
@@ -175,7 +178,11 @@ def validate() -> tuple[dict, dict]:
             if sid not in ps:
                 errors.append(f"Portable file lacks source {sid} for {c['id']}")
     index = (HERE / "index.html").read_text(encoding="utf-8")
-    for f in re.findall(r'<script\s+src="([^"]+)"\s*>\s*</script>', index):
+    script_names = re.findall(r'<script\s+src="([^"]+)"\s*>\s*</script>', index)
+    actual_claim_scripts = [f for f in script_names if re.fullmatch(r"data/claims-\d+\.js", f)]
+    if actual_claim_scripts != ["data/" + n for n in claim_files]:
+        errors.append("index.html claim-script order/count differs from generated shards")
+    for f in script_names:
         if not (HERE / f).is_file():
             errors.append(f"index.html references missing script {f}")
 
