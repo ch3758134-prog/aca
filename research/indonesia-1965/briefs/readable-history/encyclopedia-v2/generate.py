@@ -136,9 +136,23 @@ def main() -> None:
     assert not missing, f"Missing cited sources: {missing[:15]}"
     assert len({c["id"] for c in claims}) == len(claims), "Duplicate claim ID"
     assert len(seen_sources) == len(sources), "Duplicate source ID"
+    claim_files = []
     for i in range(0, len(claims), 1000):
-        write_js(f"claims-{i // 1000 + 1:02d}.js", "claims",
-                 claims[i:i+1000])
+        filename = f"claims-{i // 1000 + 1:02d}.js"
+        claim_files.append(filename)
+        write_js(filename, "claims", claims[i:i+1000])
+    # Keep the reader in lockstep with the canonical ledger, even past 3000 rows.
+    for path in OUT.glob("claims-*.js"):
+        if re.fullmatch(r"claims-\d+\.js", path.name) and path.name not in claim_files:
+            path.unlink()
+    index = HERE / "index.html"
+    html = index.read_text(encoding="utf-8")
+    pattern = r'(?m)^(?:<script src="data/claims-\d+\.js"></script>\n)+'
+    tags = "".join(f'<script src="data/{name}"></script>\n' for name in claim_files)
+    html, n = re.subn(pattern, lambda _: tags, html)
+    if n != 1:
+        raise ValueError("Expected one contiguous claim-script block in index.html")
+    index.write_text(html, encoding="utf-8", newline="\n")
     write_js("sources.js", "sources", sources)
     write_js("coverage.js", "coverage", coverage)
     raw = (HISTORY / "people-events-reference-1830-2026.html").read_text(encoding="utf-8")
