@@ -1,0 +1,44 @@
+# 2026-11-29｜印共领导层、Biro Chusus与九三〇行动：证据层级复核
+
+**状态：**研究仍开放。本札记只整理本轮重新核读的来源关系，不把争论压缩成“全党策划”或“全党不知情”二选一。
+
+## 一、可确认的组织层次
+
+1. **公开的群众党与秘密军事联络机构不是同一层级。** 1968年CIA/SRS《Indonesia—1965: The Coup That Backfired》将Biro Chusus描述为1964年11月设于Aidit直接之下、由Sjam负责的秘密机构，称其职能是处理公开党组织无法进行的秘密任务，尤其是军队联络。该报告又称Sjam、Pono、Walujo等分别“管理”与Supardjo、Untung、Latief、Sujono等人的联系；它明确提醒这些军官未必是党员。这里“联系/培育/引导”不能直接等同于正式党员身份或单向军令。来源S251是解密情报重建，不是同期党内组织文件。
+2. **公开组织的知情范围仍未完全查明。** CIA报告称该机构对大部分公开党组织保密，并推断Aidit之外几乎无人知晓；但该推断部分倚赖Sjam等人的军方审讯供述。相反，Sudisman在1967年庭审陈述称，Aidit在政治局会议上报告“进步军官”要采取预防行动，并安排少数干部去地方听RRI广播、支持革命委员会；这至少表明Sudisman所述的部分政治局层面并非毫无所闻。两条材料不能机械合并成“政治局全体知情/批准”：Sudisman没有给出逐人出席、会议日期或原始记录，CIA关于隐秘分层的判断也不是会议纪要。
+
+## 二、Sudisman陈述所能证明与不能证明的内容
+
+Sudisman的《责任分析》是1967年7月21日特别军事法庭上的被告陈述，英文译本由Benedict Anderson翻译、1975年出版；按证词本身，他自称被拘押七个多月、受讯问至少70小时，陈述依据狱中记忆而非查阅文件。证词处在军事审判和死亡威胁背景中，不能脱离辩护策略使用。
+
+陈述内至少有四项必须同时保留的内容：
+
+- Sudisman说自己“作为个人”参与失败的九三〇行动，承认该行动是印共领导人的政治行动之一，并称自己承担Aidit、Lukman、Njoto、Sakirman等已故同志相关政治行动的责任。
+- 他同时明确说，印共全党未作为一个组织发动行动；他以没有全体中央委员会决议、地方干部出发过晚、群众没有被预先动员等作论据。
+- 他并未重复1965年10月6日印共政治局“党完全不知情、这是军内事件”的公开口径；相反，他称Aidit曾向政治局谈及军官行动及派干部支持委员会。
+- 他声称不参与拟定行动命令、不决定革命委员会成员，也没有到Halim、Lubang Buaya或Pondok Gede。这些是否为事实，仍需与Supardjo、Untung等人的庭审原始记录和行动日志互证。
+
+因此，最稳妥的当前结论是：**已有当事人证词支持Aidit及部分印共领导人对军官行动有事前知情、政治支持或有限协助；同时现有材料不足以证明整个中央委员会形成正式作战决议，也不足以把Biro Chusus的联络网络与每个军方行动环节都连成一条完整、已证实的命令链。**“政治支持”“少数干部部署”“联络/促成”“军事指挥”“全党授权”是不同命题，必须分别查证。
+
+## 三、来源冲突与偏差控制
+
+- 1965年10月26日美国驻雅加达使馆电报把Aidit及PKI高层列为主要责任者，并说Aidit等几乎肯定参与策划；这是事后数周的快速情报判断。该电报自称许多关键事实尚不清楚。其编辑注还提及CIA/OCI 10月28日另一份分析认为“党领导层的作用仍不清楚”。这是不同机构/时间的判断差异，不是后者对前者的独立事实核验。[S135]
+- CIA/SRS报告关于“会议、参与者和行动过程”的核心章节明言完全建立在参与者审讯材料上。报告附录会讨论审讯记录的有效性，但这不消除讯问环境、翻译、供述版本和选择性刊印的问题；且报告的若干句子从“供述称”升级为作者断定。应回到逐份讯问笔录、法庭交叉询问与非被告来源，而不能将CIA作者的确信度当成证据独立性。[S251]
+- Sudisman的庭审陈述本身是极重要的一手政治文本，能证明他在特定审判情境下公开承认和否认了什么；它不能自动证明其中所有叙事为真。其对全党责任的切割也同时具有事实主张和政治辩护功能。[S260]
+- 1966年政治局自我批评及1971年选集可说明幸存党领导层如何重新诊断失败和党内战略，但属于失败后的政治文本，不能代替1965年决策记录。[S1331]
+
+## 四、下一条证据链
+
+1. 取得并逐字校核Sujono Pradigdo在Sudisman案与Supardjo案中的原始庭审笔录：John Roosa所引档案定位为Mahmilub Sudisman案卷第2卷415、447页及Supardjo案第II册494–496页；目前读到的是引文/转述，不是原始卷宗。
+2. 对照Sjam、Untung、Latief、Supardjo、Njono、Sudisman各自讯问/庭审版本，逐项记录供述时间、讯问机关、是否有辩护律师、是否能交叉询问及相互矛盾处。
+3. 找1965年10月6日政治局声明原版、RRI播音文本、各省干部抵达日期和实际行动记录，判断“听广播支持革命委员会”如何执行。
+4. 找1965年8—9月政治局/常务委员会、Aidit与Sjam联络、特别局任务和军官会议的同期记录；目前未见原始会议纪要、命令或可靠的电报原件。
+5. 单独检验Aidit是否批准行动、何时确定日期、Supardjo/军官是否能独立决定、领导层是否有不同目标；不能从Aidit-Sjam关系推断Sukarno、Subandrio或Omar Dani的共谋。
+
+## 本轮资料定位
+
+- S251: CIA/SRS, *Indonesia—1965: The Coup That Backfired*, CIA/SRS RSS 0033-68 (Dec. 1968), especially printed pp. 99–105, 311–316; CIA Reading Room PDF https://www.cia.gov/readingroom/docs/esau-40.pdf. Report’s printed page 99 note states the conspiracy/planning section is based entirely on participant interrogations.
+- S260: Sudisman, *Analysis of Responsibility*, speech at Mahmilub, 21 July 1967; Anderson translation, Works Co-operative, Oct. 1975; online transcription https://www.marxists.org/history/indonesia/1967-SudismanAnalysis.htm, especially lines 45–50, 175–190, 291–305, 411–420.
+- S1331: Political Bureau attributed self-criticism, Sept. 1966 text; later 1971 collected edition and digital transcription. Use as post-defeat party diagnosis, not contemporaneous operational order.
+- S135: U.S. Embassy Jakarta telegram 1184, 26 Oct. 1965, FRUS vol. XXVI doc. 161; https://history.state.gov/historicaldocuments/frus1964-68v26/d161.
+- Search lead S360? Verify against the archive before assigning new IDs: Sujono Pradigdo testimony in the 1967 Sudisman and Supardjo Mahmilub dossiers, cited in *Journal of Southeast Asian Studies* 2010 article footnote 28, DOI https://doi.org/10.1017/S0022463410000051. Do not treat the article citation as the testimony itself.
