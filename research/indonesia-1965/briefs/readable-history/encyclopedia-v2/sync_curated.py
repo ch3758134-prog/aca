@@ -67,7 +67,7 @@ def append_referenced_claims(page):
         return records
 
     claim_files = sorted((p.name for p in (HERE / "data").glob("claims-*.js")
-                          if re.fullmatch(r"claims-\\d+\\.js", p.name)),
+                          if re.fullmatch(r"claims-\d+\.js", p.name)),
                          key=lambda name: int(name.split("-")[1].split(".")[0]))
     full_claims = all_records(claim_files, "claims")
     full_sources = all_records(("sources.js",), "sources")
