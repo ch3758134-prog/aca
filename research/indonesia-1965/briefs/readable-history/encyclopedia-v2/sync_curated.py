@@ -66,7 +66,10 @@ def append_referenced_claims(page):
                         records[row["id"]] = row
         return records
 
-    full_claims = all_records(("claims-01.js","claims-02.js","claims-03.js"), "claims")
+    claim_files = sorted((p.name for p in (HERE / "data").glob("claims-*.js")
+                          if re.fullmatch(r"claims-\\d+\\.js", p.name)),
+                         key=lambda name: int(name.split("-")[1].split(".")[0]))
+    full_claims = all_records(claim_files, "claims")
     full_sources = all_records(("sources.js",), "sources")
     portable = data_records(page)
     def existing(bucket):
