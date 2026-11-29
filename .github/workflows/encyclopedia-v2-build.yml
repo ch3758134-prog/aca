@@ -70,7 +70,7 @@ jobs:
               python3 "$d/browser_smoke.py"
             fi
 
-            git add -A -- "$d/standalone-full.html" "$d/standalone.html" "$d"/data/claims-*.js "$d/data/sources.js" "$d/data/coverage.js"
+            git add -A -- "$d/index.html" "$d/standalone-full.html" "$d/standalone.html" "$d"/data/claims-*.js "$d/data/sources.js" "$d/data/coverage.js"
             if git diff --cached --quiet; then
               echo "Latest checked branch already has reproducible complete HTML"
               exit 0
